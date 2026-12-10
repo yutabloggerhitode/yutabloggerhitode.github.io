@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yutabloggerhitode.github.io/sitemap.xml
+Sitemap: https://yutabloggerhitode.github.io/hitode-game-center/sitemap.xml
